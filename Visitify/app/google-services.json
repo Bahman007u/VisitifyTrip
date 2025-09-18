@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "442710346618",
+    "project_id": "lovelytrip-ac03c",
+    "storage_bucket": "lovelytrip-ac03c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442710346618:android:2a9800553b70976aba64c3",
+        "android_client_info": {
+          "package_name": "com.example.shopify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFRzTi1TMvQ0Uwf23Z-_dkjzZ13qXT47I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

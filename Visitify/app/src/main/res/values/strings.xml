@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Visitify</string>
+    <string name="manage_your_trips_n_with_our_app">Manage Your Trips\n with our App</string>
+    <string name="let_s_start">Let\'s Start</string>
+    <string name="bus">Bus</string>
+    <string name="boat">Boat</string>
+    <string name="flight">Flight</string>
+    <string name="train">Train</string>
+    <string name="travel_made_neffortless">Travel made\nEffortless</string>
+    <string name="viana_qurbani">Aiman Rashidi</string>
+    <string name="upcoming_schedules">Upcoming Schedules</string>
+    <string name="recommendations_place">Recommendations Place</string>
+    <string name="title">title</string>
+</resources>
+
+
+
+
